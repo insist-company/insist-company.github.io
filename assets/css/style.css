@@ -154,6 +154,31 @@ h2 { font-size: clamp(2.1rem, 3.7vw, 3.5rem); line-height: 1.12; letter-spacing:
 .applications-page .hero h1 { max-width: 11em; }
 .applications-page .app-list { display: grid; gap: 2rem; }
 .applications-page .app-copy { min-width: 0; }
+/* Scheda app compatta: icona accanto a nome e payoff, stessa gerarchia a ogni larghezza. */
+.applications-page .app-card { grid-template-columns: minmax(0, 1fr); max-width: 42rem; }
+.applications-page .app-copy { padding: 2rem; }
+.applications-page .app-copy > p { margin-top: 1rem; line-height: 1.5; }
+.applications-page .app-header { display: flex; align-items: center; gap: 1.5rem; }
+.applications-page .app-icon { flex: none; width: 5.5rem; height: 5.5rem; border-radius: 18%; }
+.applications-page .app-header h3 { margin-top: 0; }
+.applications-page .app-header .app-lead { margin-top: .35rem; text-wrap: balance; }
+.applications-page .actions { flex-direction: column; align-items: flex-start; gap: .25rem; margin-top: 1.25rem; }
+.applications-page .store-buttons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; width: 100%; max-width: 19rem; }
+.applications-page .store-buttons .button { justify-content: center; gap: .5rem; min-height: 44px; padding: .6rem .5rem; white-space: nowrap; }
+.applications-page .app-copy .actions .text-link { min-height: 44px; margin-top: 0; font-weight: 500; }
+@media (max-width: 47.99rem) {
+  .applications-page .app-copy { padding: 1.5rem 1.25rem 1.25rem; }
+  .applications-page .app-copy > p { margin-top: .875rem; }
+  .applications-page .actions { margin-top: 1rem; }
+  .applications-page .app-header { gap: 1rem; }
+  .applications-page .app-icon { width: 3.5rem; height: 3.5rem; }
+  .applications-page .app-header h3 { font-size: 2.25rem; }
+  .applications-page .app-header .app-lead { font-size: 1rem; line-height: 1.4; }
+}
+@media (max-width: 22.49rem) {
+  .applications-page .store-buttons { gap: .5rem; }
+  .applications-page .store-buttons .button { gap: .3rem; padding-inline: .25rem; font-size: .8rem; }
+}
 .applications-page #portfolio-title { max-width: none; }
 .applications-page .main-navigation a[aria-current="page"],
 .applications-page .site-footer nav a[aria-current="page"] {
